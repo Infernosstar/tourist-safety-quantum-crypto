@@ -1,0 +1,21 @@
+# Core dependencies for Tourist Safety System
+pqcrypto>=0.3.4
+web3>=7.13.0
+py-solc-x>=2.0.4
+
+# QR Code generation and processing
+qrcode[pil]>=7.4.2
+pyzbar>=0.1.9
+opencv-python>=4.5.0
+
+# Image processing
+Pillow>=9.0.0
+
+# Blockchain utilities
+eth-account>=0.13.0
+eth-utils>=5.0.0
+
+# Development and testing (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
